@@ -5,6 +5,14 @@ type: software
 version: 1.0.0
 date-released: 2026-12-05
 license: CC-BY-NC-ND-4.0
+doi: 10.5281/zenodo.24868056
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24868056
+    description: "DOI de todas as versões (aponta sempre para a mais recente)"
+  - type: doi
+    value: 10.5281/zenodo.24868057
+    description: "DOI da versão 1.0.0"
 url: "https://osintecachaca.com.br"
 repository-code: "https://github.com/emersonwendt/osintecachaca.com.br"
 abstract: >-
