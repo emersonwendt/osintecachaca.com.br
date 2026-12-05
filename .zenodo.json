@@ -1,0 +1,15 @@
+{
+  "title": "Osint & Cachaça: site da comunidade brasileira de OSINT (osintecachaca.com.br)",
+  "upload_type": "software",
+  "description": "<p>Site do Osint &amp; Cachaça (https://osintecachaca.com.br), comunidade brasileira de inteligência de fontes abertas (OSINT) que realiza encontros presenciais pelo país desde 2023.</p><p>Reúne o histórico das edições (23 encontros em 12 cidades), as charlas e os apoiadores, a chamada para palestrantes e patrocinadores, as conexões com projetos parceiros e a página da Digital Investigation Village (https://osintecachaca.com.br/div), trilha de investigação digital em conferências de segurança.</p>",
+  "creators": [
+    {"name": "Wendt, Emerson", "affiliation": "Polímata Inc.", "orcid": "0000-0002-0195-5445"}
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "language": "por",
+  "keywords": ["OSINT", "inteligência de fontes abertas", "investigação digital", "comunidade", "eventos"],
+  "related_identifiers": [
+    {"identifier": "https://osintecachaca.com.br", "relation": "isSupplementTo", "resource_type": "other"}
+  ],
+  "access_right": "open"
+}
