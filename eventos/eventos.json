@@ -388,6 +388,17 @@
    }
   },
   {
+   "nome": "BSides Vitória 2027",
+   "inicio": "2027-06-05",
+   "fim": "",
+   "cidade": "Vila Velha (ES), UVV",
+   "pais": "Brasil",
+   "regiao": "Brasil",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsides.vix.br/"
+  },
+  {
    "nome": "International Conference on Cyber Security (ICCS) 2027",
    "inicio": "2027-06-21",
    "fim": "2027-06-23",
