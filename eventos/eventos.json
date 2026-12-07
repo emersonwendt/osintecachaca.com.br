@@ -510,12 +510,12 @@
    "nome": "BSides Fortaleza 2027",
    "inicio": "2027-08-21",
    "fim": "",
-   "cidade": "Fortaleza",
+   "cidade": "Fortaleza (CE), local a definir",
    "pais": "Brasil",
    "regiao": "Brasil",
    "formato": "presencial",
-   "tema": "Segurança da informação",
-   "url": "https://bsides.org/event/bsides-fortaleza-2/"
+   "tema": "Segurança da informação e CTF",
+   "url": "https://bsidesfortaleza.com.br"
   },
   {
    "nome": "SANS DFIR Summit 2027",
