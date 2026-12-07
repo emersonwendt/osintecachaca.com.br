@@ -56,6 +56,24 @@
    }
   },
   {
+   "nome": "BSides London 2026",
+   "inicio": "2026-12-12",
+   "fim": "",
+   "cidade": "Londres",
+   "pais": "Reino Unido",
+   "regiao": "Europa",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsides.london/2026",
+   "chamadas": {
+    "papers": {
+     "status": "fechada",
+     "ate": "",
+     "url": "https://bsides.london/"
+    }
+   }
+  },
+  {
    "nome": "SANS Cyber Threat Intelligence Summit 2027",
    "inicio": "2027-02-01",
    "fim": "2027-02-02",
@@ -213,6 +231,47 @@
    }
   },
   {
+   "nome": "BSidesSF 2027",
+   "inicio": "2027-04-03",
+   "fim": "2027-04-04",
+   "cidade": "San Francisco (CA)",
+   "pais": "EUA",
+   "regiao": "EUA",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsidessf.org/",
+   "chamadas": {
+    "papers": {
+     "status": "fechada",
+     "ate": "2026-11-13",
+     "url": "https://pretalx.com/bsidessf-2027/"
+    }
+   }
+  },
+  {
+   "nome": "BSides Prague 2027",
+   "inicio": "2027-04-07",
+   "fim": "2027-04-08",
+   "cidade": "Praga",
+   "pais": "Tchéquia",
+   "regiao": "Europa",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://www.bsidesprg.cz/",
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "2026-12-31",
+     "url": "https://cfp.bsidesprg.cz/2027/cfp"
+    },
+    "patrocinio": {
+     "status": "aberta",
+     "ate": "",
+     "url": "https://www.bsidesprg.cz/sponsors/call_for_sponsors.pdf"
+    }
+   }
+  },
+  {
    "nome": "Cellebrite C2C User Summit 2027",
    "inicio": "2027-04-12",
    "fim": "2027-04-16",
@@ -222,6 +281,47 @@
    "formato": "presencial",
    "tema": "Forense digital móvel",
    "url": "https://c2c.cellebrite.com/event/2027/overview"
+  },
+  {
+   "nome": "BSides Porto 2027",
+   "inicio": "2027-05-06",
+   "fim": "2027-05-07",
+   "cidade": "Porto",
+   "pais": "Portugal",
+   "regiao": "Europa",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsidesporto.org/",
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "2027-03-01",
+     "url": "https://sessionize.com/bsides-porto-2027/"
+    },
+    "voluntarios": {
+     "status": "aberta",
+     "ate": "2027-03-01",
+     "url": "https://forms.gle/42YNQhzkRhtHGky2A"
+    }
+   }
+  },
+  {
+   "nome": "Security BSides Dublin 2027",
+   "inicio": "2027-05-22",
+   "fim": "",
+   "cidade": "Dublin",
+   "pais": "Irlanda",
+   "regiao": "Europa",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://www.bsidesdub.ie/",
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "2027-01-17",
+     "url": "https://sessionize.com/security-bsides-dublin-2027/"
+    }
+   }
   },
   {
    "nome": "OSMOSISCon 2027",
@@ -333,6 +433,40 @@
    "url": "https://investigation.digital"
   },
   {
+   "nome": "BSides Athens 2027",
+   "inicio": "2027-06-26",
+   "fim": "",
+   "cidade": "Atenas",
+   "pais": "Grécia",
+   "regiao": "Europa",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://www.bsidesath.gr/"
+  },
+  {
+   "nome": "Security BSides CDMX 2027",
+   "inicio": "2027-07-16",
+   "fim": "",
+   "cidade": "Cidade do México",
+   "pais": "México",
+   "regiao": "América Latina",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsidescdmx.org/",
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "2027-04-17",
+     "url": "https://sessionize.com/bsidescdmx27"
+    },
+    "patrocinio": {
+     "status": "aberta",
+     "ate": "",
+     "url": "https://bsidescdmx.org/es/evento/2027/patrocinadores/"
+    }
+   }
+  },
+  {
    "nome": "Black Hat USA 2027",
    "inicio": "2027-07-31",
    "fim": "2027-08-05",
@@ -371,6 +505,17 @@
      "url": "https://www.cacconference.org/workshop-proposals"
     }
    }
+  },
+  {
+   "nome": "BSides Fortaleza 2027",
+   "inicio": "2027-08-21",
+   "fim": "",
+   "cidade": "Fortaleza",
+   "pais": "Brasil",
+   "regiao": "Brasil",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsides.org/event/bsides-fortaleza-2/"
   },
   {
    "nome": "SANS DFIR Summit 2027",
