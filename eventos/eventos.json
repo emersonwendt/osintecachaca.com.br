@@ -651,6 +651,17 @@
    "formato": "híbrido",
    "tema": "Cibercrime",
    "url": "https://www.mass.gov/service-details/national-cyber-crime-conference-0"
+  },
+  {
+   "nome": "Security BSides Recife",
+   "inicio": "",
+   "fim": "",
+   "cidade": "Recife (PE)",
+   "pais": "Brasil",
+   "regiao": "Brasil",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://www.bsidesrecife.com.br/"
   }
  ]
 }
