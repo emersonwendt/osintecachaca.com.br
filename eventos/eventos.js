@@ -28,7 +28,7 @@ function faixa(ev) {
 }
 
 function cartao(ev, compacto) {
-  const c = el("article", "ev" + (ev.oc ? " ev--oc" : ""));
+  const c = el("article", "ev" + (ev.oc ? " ev--oc" : "") + (ev.parceiro ? " ev--parceiro" : ""));
   if (!compacto) {
     const f = faixa(ev);
     const d = el("div", "ev__data", f.dia);
@@ -39,7 +39,7 @@ function cartao(ev, compacto) {
   corpo.appendChild(el("h3", "ev__nome", ev.nome));
   corpo.appendChild(el("p", "ev__meta", [ev.cidade, ev.pais].filter(Boolean).join(", ") + (ev.formato && ev.formato !== "presencial" ? " · " + ev.formato : "")));
   const tags = el("div", "ev__tags");
-  [ev.regiao, ev.tema, ev.oc ? (ev.oc === "village" ? "Digital Investigation Village" : "Osint & Cachaça") : ""].filter(Boolean)
+  [ev.parceiro ? "Parceiro do Osint & Cachaça" : "", ev.regiao, ev.tema, ev.oc ? (ev.oc === "village" ? "Digital Investigation Village" : "Osint & Cachaça") : ""].filter(Boolean)
     .forEach(t => tags.appendChild(el("span", "tag", t)));
   corpo.appendChild(tags);
   const ch = ev.chamadas || {}, linha = el("div", "ev__chamadas");
@@ -104,6 +104,7 @@ fetch("eventos.json?v=" + Date.now()).then(r => r.json()).then(d => {
   EVENTOS = d.eventos || [];
   if (d.atualizado_em) document.getElementById("atualizado").textContent = "Agenda conferida nos sites oficiais em " + br(d.atualizado_em) + ".";
   render();
+  convite();
 })
   .catch(() => { document.getElementById("total").textContent = "Não foi possível carregar a agenda agora."; });
 
@@ -130,3 +131,30 @@ f.addEventListener("submit", async ev => {
 });
 
 document.getElementById("ano").textContent = new Date().getFullYear();
+
+// Pop-up do evento parceiro (DICB) com chamadas abertas: uma vez por sessão do navegador.
+function convite() {
+  const ev = EVENTOS.find(e => e.parceiro && temAberta(e));
+  const dlg = document.getElementById("convite");
+  if (!ev || !dlg || !dlg.showModal || sessionStorage.getItem("convite-visto") === ev.nome) return;
+  document.getElementById("convite-nome").textContent = ev.nome;
+  const f = faixa(ev);
+  document.getElementById("convite-quando").textContent = f.dia + " " + f.mes + " · " + [ev.cidade, ev.pais].filter(Boolean).join(", ");
+  const lista = document.getElementById("convite-chamadas");
+  lista.replaceChildren();
+  CHAMADAS.forEach(([k, rot]) => {
+    const c = (ev.chamadas || {})[k];
+    if (estado(c) !== "aberta") return;
+    const a = el("a", "btn btn--caramelo convite__btn", rot + (c.ate ? " · até " + br(c.ate).slice(0, 5) : ""));
+    a.href = c.url || ev.url; a.target = "_blank"; a.rel = "noopener";
+    a.addEventListener("click", () => { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "convite-dicb-" + k, event: true }); });
+    lista.appendChild(a);
+  });
+  const site = document.getElementById("convite-site");
+  site.href = ev.url;
+  const fechar = () => { sessionStorage.setItem("convite-visto", ev.nome); dlg.close(); };
+  dlg.querySelectorAll("[data-fechar]").forEach(b => b.addEventListener("click", fechar));
+  dlg.addEventListener("cancel", () => sessionStorage.setItem("convite-visto", ev.nome));
+  dlg.addEventListener("click", e => { if (e.target === dlg) fechar(); });
+  setTimeout(() => dlg.showModal(), 900);
+}

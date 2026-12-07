@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261127">
-<link rel="stylesheet" href="eventos.css?v=20261207b">
+<link rel="stylesheet" href="eventos.css?v=20261207c">
 <script data-goatcounter="https://osintecachaca.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -131,6 +131,16 @@
   </div>
 </footer>
 
-<script src="eventos.js?v=20261207b"></script>
+<dialog class="convite" id="convite" aria-labelledby="convite-nome">
+  <button type="button" class="convite__x" data-fechar aria-label="Fechar">×</button>
+  <p class="kicker">Parceiro do Osint &amp; Cachaça · chamadas abertas</p>
+  <h2 id="convite-nome">DICB</h2>
+  <p class="convite__quando" id="convite-quando"></p>
+  <p>A Digital Investigation Conference Brazil reúne polícias, Ministério Público, Judiciário e especialistas em investigação digital. Quer palestrar, ajudar na organização ou levar sua marca?</p>
+  <div class="convite__chamadas" id="convite-chamadas"></div>
+  <p class="convite__rodape"><a id="convite-site" href="https://investigation.digital" target="_blank" rel="noopener">Conhecer a DICB</a> · <button type="button" class="convite__depois" data-fechar>Ver a agenda</button></p>
+</dialog>
+
+<script src="eventos.js?v=20261207c"></script>
 </body>
 </html>

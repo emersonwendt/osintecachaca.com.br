@@ -441,7 +441,25 @@
    "regiao": "Brasil",
    "formato": "presencial",
    "tema": "Investigação digital",
-   "url": "https://investigation.digital"
+   "url": "https://investigation.digital",
+   "parceiro": true,
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "2027-03-15",
+     "url": "https://investigation.digital/#call-for-papers"
+    },
+    "voluntarios": {
+     "status": "aberta",
+     "ate": "2027-04-30",
+     "url": "https://investigation.digital/#voluntarios"
+    },
+    "patrocinio": {
+     "status": "aberta",
+     "ate": "",
+     "url": "https://investigation.digital/#patrocinio"
+    }
+   }
   },
   {
    "nome": "BSides Athens 2027",

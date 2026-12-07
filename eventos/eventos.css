@@ -57,3 +57,18 @@ a.chamada--aberta:hover { background: #2f7d4a; color: #fff; }
   .ev__data { font-size: 1.3rem; }
   .ev-lista--compacta .ev { grid-template-columns: 1fr; }
 }
+
+/* Evento parceiro e pop-up */
+.ev--parceiro { box-shadow: 0 0 0 2px var(--ouro), 0 4px 14px rgba(59, 38, 22, .08); }
+.convite { border: 0; border-radius: var(--raio); padding: 34px 32px 26px; max-width: 520px; width: calc(100% - 32px); background: var(--madeira); color: var(--creme); box-shadow: 0 20px 60px rgba(0, 0, 0, .45); }
+.convite::backdrop { background: rgba(28, 17, 9, .7); }
+.convite h2 { color: var(--creme-2); margin: 4px 0 6px; font-size: 1.7rem; line-height: 1.15; }
+.convite .kicker { color: var(--ouro); }
+.convite__quando { color: var(--ouro); font-weight: 700; margin: 0 0 12px; }
+.convite p { color: #e6d6bd; }
+.convite__chamadas { display: grid; gap: 10px; margin: 18px 0 8px; }
+.convite__btn { text-align: center; }
+.convite__x { position: absolute; top: 10px; right: 14px; background: none; border: 0; color: var(--creme); font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.convite__rodape { font-size: .95rem; margin: 14px 0 0; text-align: center; }
+.convite__rodape a { color: var(--ouro); font-weight: 700; }
+.convite__depois { background: none; border: 0; color: var(--creme); font: inherit; text-decoration: underline; cursor: pointer; }
