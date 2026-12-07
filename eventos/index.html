@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=20261127">
-<link rel="stylesheet" href="eventos.css?v=20261207">
+<link rel="stylesheet" href="eventos.css?v=20261207b">
 <script data-goatcounter="https://osintecachaca.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -50,7 +50,7 @@
     <div class="wrap">
       <p class="kicker">Agenda da comunidade</p>
       <h1>Onde a comunidade de OSINT vai estar</h1>
-      <p class="intro intro--clara">Conferências, encontros e trilhas de OSINT, investigação digital, forense e cibercrime no Brasil, na América Latina, nos EUA e na Europa. As datas vêm do site oficial de cada evento; o que ainda não foi anunciado aparece como "a confirmar".</p>
+      <p class="intro intro--clara">Conferências, encontros e trilhas de OSINT, investigação digital, forense e cibercrime no Brasil, na América Latina, nos EUA e na Europa. As datas e as chamadas abertas (call for papers, voluntários e patrocínio) vêm do site oficial de cada evento e são conferidas toda semana; o que ainda não foi anunciado aparece como "a confirmar".</p>
       <div class="acoes">
         <a class="btn btn--ouro" href="#agenda">Ver a agenda</a>
         <a class="btn btn--linha" href="#sugerir">Sugerir um evento</a>
@@ -73,9 +73,11 @@
           <input type="search" id="busca" placeholder="Buscar por nome, cidade ou tema">
         </label>
         <label class="ev-check"><input type="checkbox" id="so-oc"> Só com Osint &amp; Cachaça ou Village</label>
+        <label class="ev-check"><input type="checkbox" id="so-call"> Com chamada aberta (papers, voluntários ou patrocínio)</label>
       </div>
 
       <p class="ev-total" id="total" aria-live="polite"></p>
+      <p class="ev-total ev-atualizado" id="atualizado"></p>
       <div id="lista" class="ev-lista"></div>
 
       <h2 class="ev-sub">Data a confirmar</h2>
@@ -129,6 +131,6 @@
   </div>
 </footer>
 
-<script src="eventos.js?v=20261207"></script>
+<script src="eventos.js?v=20261207b"></script>
 </body>
 </html>

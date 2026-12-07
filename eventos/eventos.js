@@ -5,6 +5,15 @@ const MESES_LONGOS = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho"
 
 let EVENTOS = [];
 let regiao = "";
+const CHAMADAS = [["papers", "Call for papers"], ["voluntarios", "Voluntários"], ["patrocinio", "Patrocínio"]];
+const br = s => s.split("-").reverse().join("/");
+// "aberta" com prazo vencido vira "fechada" sozinha, sem esperar a próxima atualização da agenda.
+function estado(c) {
+  if (!c || !c.status) return null;
+  if (c.status === "aberta" && c.ate && dt(c.ate) < hoje) return "fechada";
+  return c.status;
+}
+const temAberta = ev => CHAMADAS.some(([k]) => estado((ev.chamadas || {})[k]) === "aberta");
 
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 const norm = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -33,6 +42,16 @@ function cartao(ev, compacto) {
   [ev.regiao, ev.tema, ev.oc ? (ev.oc === "village" ? "Digital Investigation Village" : "Osint & Cachaça") : ""].filter(Boolean)
     .forEach(t => tags.appendChild(el("span", "tag", t)));
   corpo.appendChild(tags);
+  const ch = ev.chamadas || {}, linha = el("div", "ev__chamadas");
+  CHAMADAS.forEach(([k, rot]) => {
+    const st = estado(ch[k]);
+    if (!st) return;
+    const txt = rot + (st === "aberta" ? (ch[k].ate ? " · aberta até " + br(ch[k].ate).slice(0, 5) : " · aberta") : " · encerrada");
+    const b = el(ch[k].url && st === "aberta" ? "a" : "span", "chamada chamada--" + st, txt);
+    if (b.tagName === "A") { b.href = ch[k].url; b.target = "_blank"; b.rel = "noopener"; }
+    linha.appendChild(b);
+  });
+  if (linha.children.length) corpo.appendChild(linha);
   c.appendChild(corpo);
   if (ev.url) {
     const a = el("a", "ev__link", "Site oficial");
@@ -45,7 +64,8 @@ function cartao(ev, compacto) {
 function render() {
   const q = norm(document.getElementById("busca").value);
   const soOc = document.getElementById("so-oc").checked;
-  const passa = ev => (!regiao || ev.regiao === regiao) && (!soOc || ev.oc) &&
+  const soCall = document.getElementById("so-call").checked;
+  const passa = ev => (!regiao || ev.regiao === regiao) && (!soOc || ev.oc) && (!soCall || temAberta(ev)) &&
     (!q || norm([ev.nome, ev.cidade, ev.pais, ev.tema].join(" ")).includes(q));
 
   const datados = EVENTOS.filter(ev => ev.inicio && dt(ev.fim || ev.inicio) >= hoje && passa(ev))
@@ -78,8 +98,13 @@ document.querySelectorAll("#filtro-regiao .chip").forEach(b => b.addEventListene
 }));
 document.getElementById("busca").addEventListener("input", render);
 document.getElementById("so-oc").addEventListener("change", render);
+document.getElementById("so-call").addEventListener("change", render);
 
-fetch("eventos.json?v=" + Date.now()).then(r => r.json()).then(d => { EVENTOS = d.eventos || []; render(); })
+fetch("eventos.json?v=" + Date.now()).then(r => r.json()).then(d => {
+  EVENTOS = d.eventos || [];
+  if (d.atualizado_em) document.getElementById("atualizado").textContent = "Agenda conferida nos sites oficiais em " + br(d.atualizado_em) + ".";
+  render();
+})
   .catch(() => { document.getElementById("total").textContent = "Não foi possível carregar a agenda agora."; });
 
 // Formulário de sugestão (mesmo padrão dos formulários do site)
