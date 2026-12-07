@@ -183,3 +183,12 @@ p { margin: 0 0 1em; }
   .menu .btn { width: auto; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* Call for papers */
+.cfp-datas { list-style: none; padding: 0; margin: 22px 0 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.cfp-datas li { background: var(--noite); color: var(--branco); border-radius: 12px; padding: 14px 16px; }
+.cfp-datas b { display: block; font: 500 1rem var(--mono); color: var(--acento); }
+.cfp-datas span { font-size: .9rem; color: var(--suave-esc); }
+#palestre h3 { margin-top: 18px; }
+.nota-cfp { color: var(--suave); font-size: .95rem; margin-top: 18px; }
+@media (max-width: 600px) { .cfp-datas { grid-template-columns: 1fr; } }

@@ -14,18 +14,6 @@
    "oc": "oc"
   },
   {
-   "nome": "Osint & Cachaça no SecOps Summit",
-   "inicio": "2027-03-02",
-   "fim": "2027-03-04",
-   "cidade": "Porto Alegre",
-   "pais": "Brasil",
-   "regiao": "Brasil",
-   "formato": "presencial",
-   "tema": "OSINT",
-   "url": "https://osintecachaca.com.br",
-   "oc": "oc"
-  },
-  {
    "nome": "Digital Investigation & OSINT Village no SecOps Summit",
    "inicio": "2027-03-03",
    "fim": "",
@@ -35,7 +23,26 @@
    "formato": "presencial",
    "tema": "Investigação digital e OSINT",
    "url": "https://osintecachaca.com.br/div/#proxima",
-   "oc": "village"
+   "oc": "village",
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "2027-01-25",
+     "url": "https://osintecachaca.com.br/div/#palestre"
+    }
+   }
+  },
+  {
+   "nome": "Osint & Cachaça no SecOps Summit",
+   "inicio": "2027-03-03",
+   "fim": "",
+   "cidade": "Porto Alegre (à noite)",
+   "pais": "Brasil",
+   "regiao": "Brasil",
+   "formato": "presencial",
+   "tema": "OSINT",
+   "url": "https://osintecachaca.com.br",
+   "oc": "oc"
   },
   {
    "nome": "Osint & Cachaça na véspera da DICB",

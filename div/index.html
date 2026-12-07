@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="div.css?v=20261126">
+<link rel="stylesheet" href="div.css?v=20261207">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -72,7 +72,7 @@
       <p class="hero__lead">A Digital Investigation Village é a trilha que leva investigação digital, inteligência de fontes abertas, evidência digital e DFIR para dentro dos eventos de segurança da informação, a partir da perspectiva brasileira.</p>
       <div class="acoes">
         <a class="btn btn--acento" href="#proxima">Próxima Village: 03/03/2027, Porto Alegre</a>
-        <a class="btn btn--linha" href="#palestre">Propor uma palestra</a>
+        <a class="btn btn--linha" href="#palestre">Call for papers até 25/01</a>
       </div>
     </div>
     <div class="wrap">
@@ -110,15 +110,15 @@
     <div class="wrap">
       <p class="kicker">Próxima Village</p>
       <h2>SecOps Summit 2027 · Digital Investigation &amp; OSINT Village</h2>
-      <p class="intro"><b>Quarta-feira, 03/03/2027</b>, em Porto Alegre, dentro do SecOps Summit (2 a 4 de março). Um dia inteiro de palestras sobre investigação digital, OSINT e evidência digital. A grade está em montagem: quem quiser apresentar pode enviar a proposta pelo formulário abaixo.</p>
+      <p class="intro"><b>Quarta-feira, 03/03/2027</b>, em Porto Alegre, dentro do SecOps Summit (2 a 4 de março). Um dia inteiro de palestras sobre investigação digital, OSINT e evidência digital. A grade está em montagem e o call for papers vai até 25/01/2027. À noite, no mesmo dia, tem Osint &amp; Cachaça.</p>
       <ol class="grade">
-        <li><time>9h30</time><div><b>Palestras da manhã</b><span>Grade em montagem · chamada aberta</span></div></li>
+        <li><time>9h30</time><div><b>Palestras da manhã</b><span>Grade em montagem · call for papers até 25/01</span></div></li>
         <li class="grade__pausa"><time>12h00</time><div>Intervalo para o almoço</div></li>
-        <li><time>13h30</time><div><b>Palestras da tarde</b><span>Grade em montagem · chamada aberta</span></div></li>
+        <li><time>13h30</time><div><b>Palestras da tarde</b><span>Grade em montagem · call for papers até 25/01</span></div></li>
         <li class="grade__mesa"><time>18h15</time><div><b>Encerramento da Village</b><span>Curadoria de Emerson Wendt</span></div></li>
       </ol>
       <div class="acoes">
-        <a class="btn btn--acento" href="#palestre">Propor uma palestra</a>
+        <a class="btn btn--acento" href="#palestre">Enviar proposta (até 25/01)</a>
         <a class="btn btn--linha" href="https://secopssummit.com.br" target="_blank" rel="noopener">Site do SecOps Summit</a>
       </div>
     </div>
@@ -275,24 +275,54 @@
   <section class="sec" id="palestre">
     <div class="wrap dois">
       <div>
-        <p class="kicker">Palestre na Village</p>
-        <h2>Tem um caso, uma técnica ou uma ferramenta para mostrar?</h2>
-        <p>As grades são montadas a partir das chamadas de cada conferência, mas a Village mantém uma lista própria de interessados. Envie sua proposta: avisamos quando abrir a próxima chamada e a curadoria pode convidar você diretamente.</p>
-        <ul class="lista">
-          <li>Palestras de 30 a 50 minutos, com tempo para perguntas.</li>
-          <li>Casos reais são bem-vindos, sem dados sensíveis de vítimas ou investigados.</li>
-          <li>Profissionais de todas as áreas: segurança pública, Ministério Público, perícia, setor privado e academia.</li>
+        <p class="kicker">Call for papers · SecOps Summit 2027</p>
+        <h2>Palestre na Village do SecOps Summit</h2>
+        <p>A Digital Investigation &amp; OSINT Village ocupa um dia inteiro do SecOps Summit, em <b>03/03/2027</b>, em Porto Alegre. Procuramos palestras sobre investigação digital, OSINT, evidência digital e DFIR, com o olhar de quem investiga no Brasil.</p>
+        <ul class="cfp-datas">
+          <li><b>até 25/01/2027</b><span>envio das propostas</span></li>
+          <li><b>até 05/02/2027</b><span>resposta da curadoria</span></li>
+          <li><b>03/03/2027</b><span>Village, das 9h30 às 18h15</span></li>
         </ul>
+        <h3>Formatos</h3>
+        <ul class="lista">
+          <li><b>Palestra</b>: 30 minutos e mais 10 de perguntas.</li>
+          <li><b>Lightning talk</b>: 15 minutos, para uma técnica, uma ferramenta ou um caso.</li>
+        </ul>
+        <h3>O que a curadoria avalia</h3>
+        <ul class="lista">
+          <li>Aplicação prática e aderência a um dos seis eixos da Village.</li>
+          <li>Originalidade: caso, técnica ou pesquisa que o público ainda não viu.</li>
+          <li>Casos reais são bem-vindos, sem dados sensíveis de vítimas ou investigados.</li>
+          <li>Conteúdo técnico, não comercial: apresentação de produto não entra na grade.</li>
+        </ul>
+        <p class="nota-cfp">Profissionais de segurança pública, Ministério Público, Judiciário, perícia, setor privado e academia. Quem palestra recebe certificado. À noite, a conversa continua no Osint &amp; Cachaça do SecOps. Interessado em outras conferências? Use o mesmo formulário e escolha "Outras edições da Village".</p>
       </div>
-      <form class="form" id="proposta" method="post" action="https://formsubmit.co/c9de17376398da4020c1bc30fc92c231" data-assunto="Nova proposta de palestra · Digital Investigation Village" novalidate>
-        <h3>Propor uma palestra</h3>
+      <form class="form" id="proposta" method="post" action="https://formsubmit.co/c9de17376398da4020c1bc30fc92c231" data-assunto="Call for papers · Digital Investigation Village" novalidate>
+        <h3>Enviar proposta</h3>
         <div class="campo"><label for="p-nome">Nome *</label><input id="p-nome" name="Nome" required autocomplete="name"></div>
         <div class="campo campo--meia"><label for="p-email">E-mail *</label><input id="p-email" name="email" type="email" required autocomplete="email"></div>
         <div class="campo campo--meia"><label for="p-fone">WhatsApp com DDD *</label><input id="p-fone" name="WhatsApp" type="tel" required autocomplete="tel" pattern="[\d\s\(\)\+\.\-]{10,20}" title="Número com DDD, ex.: (51) 99999-9999" placeholder="(51) 99999-9999"></div>
         <div class="campo campo--meia"><label for="p-cidade">Cidade/UF *</label><input id="p-cidade" name="Cidade" required></div>
         <div class="campo campo--meia"><label for="p-perfil">LinkedIn ou Instagram</label><input id="p-perfil" name="Perfil" placeholder="link ou @"></div>
         <div class="campo"><label for="p-atuacao">Atuação profissional</label><input id="p-atuacao" name="Atuacao" placeholder="instituição ou empresa, cargo"></div>
+        <div class="campo"><label for="p-evento">Para qual edição? *</label>
+          <select id="p-evento" name="Evento" required>
+            <option>SecOps Summit 2027 · 03/03, Porto Alegre</option>
+            <option>Outras edições da Village (lista de interesse)</option>
+          </select></div>
         <div class="campo"><label for="p-titulo">Título da palestra *</label><input id="p-titulo" name="Titulo" required></div>
+        <div class="campo campo--meia"><label for="p-formato">Formato *</label>
+          <select id="p-formato" name="Formato" required>
+            <option>Palestra (30 min + 10 de perguntas)</option>
+            <option>Lightning talk (15 min)</option>
+            <option>Qualquer um</option>
+          </select></div>
+        <div class="campo campo--meia"><label for="p-turno">Turno de preferência</label>
+          <select id="p-turno" name="Turno">
+            <option>Indiferente</option>
+            <option>Manhã</option>
+            <option>Tarde</option>
+          </select></div>
         <div class="campo"><label for="p-eixo">Eixo *</label>
           <select id="p-eixo" name="Eixo" required>
             <option value="">Escolha</option>
@@ -304,8 +334,9 @@
             <option>Investigação e proteção de dados</option>
             <option>Outro</option>
           </select></div>
-        <div class="campo"><label for="p-resumo">Resumo *</label><textarea id="p-resumo" name="Resumo" rows="4" maxlength="1000" required placeholder="O que o público vai aprender?"></textarea></div>
-        <div class="campo"><label for="p-evento">Conferência ou cidade de interesse</label><input id="p-evento" name="Evento" placeholder="ex.: SecOps Summit, BSides, 307c, qualquer uma"></div>
+        <div class="campo"><label for="p-resumo">Resumo *</label><textarea id="p-resumo" name="Resumo" rows="5" maxlength="1500" required placeholder="O problema, o que você vai mostrar e o que o público leva para casa (até 1.500 caracteres)"></textarea></div>
+        <div class="campo"><label for="p-bio">Minibio *</label><textarea id="p-bio" name="Minibio" rows="3" maxlength="600" required placeholder="Até 600 caracteres, para o card e a apresentação"></textarea></div>
+        <div class="campo"><label for="p-antes">Já apresentou este tema? Onde?</label><input id="p-antes" name="Apresentado_antes" placeholder="evento e ano, ou link do vídeo"></div>
         <label class="aceite"><input type="checkbox" name="Consentimento" value="Sim" required> Autorizo o uso destes dados (e-mail e WhatsApp) para contato sobre a palestra, conforme a LGPD. Eles não serão repassados a terceiros.</label>
         <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn btn--acento" type="submit">Enviar proposta</button>
@@ -339,6 +370,6 @@
   </div>
 </footer>
 
-<script src="div.js?v=20261126" defer></script>
+<script src="div.js?v=20261207" defer></script>
 </body>
 </html>

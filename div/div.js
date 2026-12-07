@@ -31,7 +31,7 @@ document.querySelectorAll("form.form").forEach((f) => {
     if (f.querySelector("[name=_honey]").value) return; // robô
     const dados = {};
     new FormData(f).forEach((v, k) => { if (k !== "_honey") dados[k] = v; });
-    dados._subject = f.dataset.assunto;
+    dados._subject = f.dataset.assunto + (dados.Evento ? " · " + dados.Evento : "");
     dados._template = "table";
     dados._captcha = "false";
     dados.Origem = "Site osintecachaca.com.br/div";
