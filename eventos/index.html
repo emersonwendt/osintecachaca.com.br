@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda de eventos de OSINT e investigação digital · Osint &amp; Cachaça</title>
+<meta name="description" content="Agenda de conferências e encontros de OSINT, investigação digital, forense e cibercrime no Brasil, na América Latina, nos EUA e na Europa, com curadoria do Osint &amp; Cachaça.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#3B2616">
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Osint &amp; Cachaça">
+<meta property="og:title" content="Agenda de eventos de OSINT e investigação digital">
+<meta property="og:description" content="Conferências e encontros no Brasil, na América Latina, nos EUA e na Europa, com curadoria do Osint &amp; Cachaça.">
+<meta property="og:image" content="https://osintecachaca.com.br/assets/img/og-image.jpg">
+<meta property="og:url" content="https://osintecachaca.com.br/eventos/">
+<link rel="canonical" href="https://osintecachaca.com.br/eventos/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css?v=20261127">
+<link rel="stylesheet" href="eventos.css?v=20261207">
+<script data-goatcounter="https://osintecachaca.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="topo__in">
+    <a class="marca" href="../" aria-label="Osint &amp; Cachaça, página inicial">
+      <img src="../assets/img/logo-nova-selo-160.png" alt="" width="48" height="48">
+      <span>Osint &amp; Cachaça</span>
+    </a>
+    <nav class="menu menu--sub" aria-label="Seções">
+      <a href="../">Início</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#sugerir">Sugerir evento</a>
+      <a class="btn btn--ouro btn--peq" href="../#contato">Entrar na comunidade</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="sec escuro ev-hero">
+    <div class="wrap">
+      <p class="kicker">Agenda da comunidade</p>
+      <h1>Onde a comunidade de OSINT vai estar</h1>
+      <p class="intro intro--clara">Conferências, encontros e trilhas de OSINT, investigação digital, forense e cibercrime no Brasil, na América Latina, nos EUA e na Europa. As datas vêm do site oficial de cada evento; o que ainda não foi anunciado aparece como "a confirmar".</p>
+      <div class="acoes">
+        <a class="btn btn--ouro" href="#agenda">Ver a agenda</a>
+        <a class="btn btn--linha" href="#sugerir">Sugerir um evento</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="agenda">
+    <div class="wrap">
+      <div class="ev-filtros" role="group" aria-label="Filtrar eventos">
+        <div class="ev-chips" id="filtro-regiao">
+          <button type="button" class="chip ativo" data-regiao="">Todos</button>
+          <button type="button" class="chip" data-regiao="Brasil">Brasil</button>
+          <button type="button" class="chip" data-regiao="América Latina">América Latina</button>
+          <button type="button" class="chip" data-regiao="EUA">EUA</button>
+          <button type="button" class="chip" data-regiao="Europa">Europa</button>
+        </div>
+        <label class="ev-busca">
+          <span class="sr">Buscar evento</span>
+          <input type="search" id="busca" placeholder="Buscar por nome, cidade ou tema">
+        </label>
+        <label class="ev-check"><input type="checkbox" id="so-oc"> Só com Osint &amp; Cachaça ou Village</label>
+      </div>
+
+      <p class="ev-total" id="total" aria-live="polite"></p>
+      <div id="lista" class="ev-lista"></div>
+
+      <h2 class="ev-sub">Data a confirmar</h2>
+      <p class="intro">Eventos que costumam acontecer todo ano, mas ainda sem data publicada para a próxima edição.</p>
+      <div id="lista-confirmar" class="ev-lista ev-lista--compacta"></div>
+
+      <p class="nota">Viu uma data errada ou um evento que faltou? Use o formulário abaixo. A agenda é revisada pela curadoria do Osint &amp; Cachaça antes de cada atualização.</p>
+    </div>
+  </section>
+
+  <section class="sec sec--clara" id="sugerir">
+    <div class="wrap ev-sugerir">
+      <div>
+        <p class="kicker">Para organizadores</p>
+        <h2>Sugira um evento para a agenda</h2>
+        <p>Organiza uma conferência, um encontro ou uma trilha de OSINT, investigação digital ou forense? Envie os dados. A curadoria confere no site oficial e inclui na próxima atualização da agenda.</p>
+        <ul class="lista">
+          <li>Precisamos do site oficial, onde a data esteja publicada.</li>
+          <li>Eventos gratuitos e pagos são bem-vindos.</li>
+          <li>Quer levar um Osint &amp; Cachaça ou a Digital Investigation Village ao seu evento? Conte no campo de mensagem.</li>
+        </ul>
+      </div>
+      <form class="form" id="form-evento" method="post" action="https://formsubmit.co/c9de17376398da4020c1bc30fc92c231" data-assunto="Sugestão de evento para a agenda · Osint & Cachaça" novalidate>
+        <h3>Dados do evento</h3>
+        <div class="campo"><label for="e-nome">Nome do evento *</label><input id="e-nome" name="Evento" required></div>
+        <div class="campo campo--meia"><label for="e-inicio">Data de início *</label><input id="e-inicio" name="Inicio" type="date" required></div>
+        <div class="campo campo--meia"><label for="e-fim">Data de fim</label><input id="e-fim" name="Fim" type="date"></div>
+        <div class="campo campo--meia"><label for="e-cidade">Cidade e país *</label><input id="e-cidade" name="Local" required placeholder="ex.: Lisboa, Portugal"></div>
+        <div class="campo campo--meia"><label for="e-formato">Formato</label>
+          <select id="e-formato" name="Formato"><option>Presencial</option><option>Online</option><option>Híbrido</option></select></div>
+        <div class="campo"><label for="e-site">Site oficial *</label><input id="e-site" name="Site" type="url" required placeholder="https://"></div>
+        <div class="campo"><label for="e-tema">Tema principal</label><input id="e-tema" name="Tema" placeholder="ex.: OSINT, forense digital, cibercrime"></div>
+        <div class="campo campo--meia"><label for="e-contato">Seu nome *</label><input id="e-contato" name="Nome" required autocomplete="name"></div>
+        <div class="campo campo--meia"><label for="e-email">Seu e-mail *</label><input id="e-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="campo"><label for="e-msg">Mensagem</label><textarea id="e-msg" name="Mensagem" rows="3" maxlength="800"></textarea></div>
+        <label class="aceite"><input type="checkbox" name="Consentimento" value="Sim" required> Autorizo o uso destes dados para contato sobre a inclusão do evento, conforme a LGPD. Eles não serão repassados a terceiros.</label>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--caramelo" type="submit">Enviar sugestão</button>
+        <p class="form__msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape__in">
+    <img src="../assets/img/logo-nova-200.png" alt="" width="100" height="94">
+    <p>Agenda com curadoria do <a href="../">Osint &amp; Cachaça</a>, uma iniciativa da <b>Polímata Inc.</b> com apoio da <b>WB Educação</b>. As datas e os links são dos organizadores de cada evento; confira sempre no site oficial antes de se programar.</p>
+    <p class="ano-atual">© <span id="ano">2026</span> Osint &amp; Cachaça</p>
+  </div>
+</footer>
+
+<script src="eventos.js?v=20261207"></script>
+</body>
+</html>
