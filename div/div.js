@@ -57,4 +57,29 @@ document.querySelectorAll("form.form").forEach((f) => {
   });
 });
 
+// Vídeos: carrossel e player do YouTube (sem cookies) só depois do clique
+const trilho = document.querySelector(".carrossel__trilho");
+if (trilho) {
+  const ant = document.querySelector(".carrossel__seta--ant");
+  const prox = document.querySelector(".carrossel__seta--prox");
+  const passo = () => trilho.querySelector(".video").offsetWidth + 20;
+  const atualiza = () => {
+    ant.disabled = trilho.scrollLeft < 8;
+    prox.disabled = trilho.scrollLeft + trilho.clientWidth > trilho.scrollWidth - 8;
+  };
+  ant.addEventListener("click", () => trilho.scrollBy({ left: -passo() }));
+  prox.addEventListener("click", () => trilho.scrollBy({ left: passo() }));
+  trilho.addEventListener("scroll", atualiza, { passive: true });
+  window.addEventListener("resize", atualiza);
+  atualiza();
+  trilho.querySelectorAll(".video__play").forEach((b) => b.addEventListener("click", () => {
+    const f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.id + "?autoplay=1&rel=0";
+    f.title = b.getAttribute("aria-label");
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    b.replaceWith(f);
+  }));
+}
+
 document.getElementById("ano").textContent = new Date().getFullYear();
