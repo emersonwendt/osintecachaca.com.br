@@ -19,7 +19,7 @@
     var f = [el("p", { classe: "kicker", texto: info.nome + (info.data ? " · " + OC.dataBR(info.data) : "") }),
              el("h1", { texto: info.sorteio_titulo || "Sorteio" })];
     if (info.sorteio_premio) f.push(el("p", { classe: "premio" }, [el("b", { texto: "Prêmio: " }), info.sorteio_premio]));
-    if (info.patrocinador) f.push(el("p", { classe: "patrocinio", texto: "Sorteio com apoio de " + info.patrocinador + "." }));
+    if (info.patrocinador) f.push(el("p", { classe: "patrocinio" }, [el("span", { texto: "Sorteio com apoio de " + info.patrocinador + "." }), OC.logoApoio(info.patrocinador, "../")]));
     return f;
   }
 

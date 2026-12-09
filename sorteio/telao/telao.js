@@ -10,6 +10,7 @@
   function montar() {
     ui.titulo = el("h1", { texto: "" });
     ui.premio = el("p", { classe: "premio" });
+    ui.apoio = el("div", { classe: "telao__apoio" });
     ui.num = el("div", { classe: "tambor__num", texto: "?" });
     ui.nome = el("div", { classe: "tambor__nome", texto: "Boa sorte!" });
     ui.rot = el("div", { classe: "tambor__rot", texto: "Número da sorte" });
@@ -23,7 +24,7 @@
       el("p", { classe: "telao__url", texto: "osintecachaca.com.br/sorteio" }),
       el("div", { classe: "placar" }, [el("div", {}, [ui.total, "inscritos"]), el("div", {}, [ui.disp, "disponíveis"])])
     ]);
-    var grade = el("div", { classe: "telao__grade" }, [ui.qr, el("div", {}, [ui.titulo, ui.premio, ui.tambor, ui.ganh])]);
+    var grade = el("div", { classe: "telao__grade" }, [ui.qr, el("div", {}, [ui.titulo, ui.premio, ui.tambor, ui.apoio, ui.ganh])]);
 
     ui.btSortear = el("button", { classe: "bt", texto: "Sortear (espaço)", onclick: sortear });
     var controles = el("div", { classe: "controles" }, [
@@ -88,6 +89,11 @@
     ui.titulo.textContent = ev.sorteio_titulo || "Sorteio";
     ui.premio.textContent = ev.sorteio_premio ? "Prêmio: " + ev.sorteio_premio : "";
     ui.premio.style.display = ev.sorteio_premio ? "" : "none";
+    if (ui.apoio.dataset.nome !== (ev.patrocinador || "")) {
+      ui.apoio.dataset.nome = ev.patrocinador || "";
+      OC.limpar(ui.apoio);
+      if (ev.patrocinador) { ui.apoio.appendChild(el("span", { texto: "Apoio" })); ui.apoio.appendChild(OC.logoApoio(ev.patrocinador, "../../") || el("b", { texto: ev.patrocinador })); }
+    }
     ui.qr.style.visibility = ev.sorteio_aberto ? "visible" : "hidden";
     ui.total.textContent = dados.total; ui.disp.textContent = disponiveis().length;
     if (document.activeElement !== ui.inTit) ui.inTit.value = ev.sorteio_titulo || "";

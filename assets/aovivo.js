@@ -122,11 +122,19 @@
     }, function (e) { limpar(caixa).appendChild(el("p", { classe: "vazio", texto: e.message })); });
   }
 
+  // Logos de apoiadores (arquivo em assets/img/apoio/). A chave é o nome gravado em oc.eventos.patrocinador.
+  var LOGOS = { "WB Educação": "wb-educacao.png" };
+  function logoApoio(nome, raiz) {
+    var arq = LOGOS[nome];
+    if (!arq) return null;
+    return el("span", { classe: "apoio-logo" }, [el("img", { src: (raiz || "../") + "assets/img/apoio/" + arq, alt: nome })]);
+  }
+
   function telaCheia() {
     if (document.fullscreenElement) document.exitFullscreen();
     else document.documentElement.requestFullscreen().catch(function () {});
   }
 
   window.OC = { rpc: rpc, evento: evento, slugDaUrl: slugDaUrl, dispositivo: dispositivo, el: el, limpar: limpar,
-    aviso: aviso, dataBR: dataBR, PIN: PIN, portaPin: portaPin, telaCheia: telaCheia };
+    aviso: aviso, dataBR: dataBR, PIN: PIN, portaPin: portaPin, telaCheia: telaCheia, logoApoio: logoApoio };
 })();

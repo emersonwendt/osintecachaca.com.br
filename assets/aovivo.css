@@ -8,7 +8,12 @@
 .estreito h1 { font-size: clamp(1.8rem, 6vw, 2.5rem); }
 .premio { background: var(--madeira); color: var(--creme); border-radius: 14px; padding: 14px 18px; margin: 0 0 22px; }
 .premio b { color: var(--ouro); }
-.patrocinio { font-size: .95rem; color: var(--suave); margin: -10px 0 20px; }
+.patrocinio { font-size: .95rem; color: var(--suave); margin: -10px 0 20px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.apoio-logo { display: inline-flex; background: #fff; border-radius: 10px; padding: 4px 8px; }
+.apoio-logo img { height: 52px; width: auto; display: block; }
+.telao__apoio { display: flex; align-items: center; gap: 16px; margin: 2vh 0 0; text-transform: uppercase; letter-spacing: .2em; font-weight: 700; color: var(--ouro); font-size: .9em; }
+.telao__apoio:empty { display: none; }
+.telao__apoio .apoio-logo img { height: 12vh; }
 
 /* Formulários */
 .form label { display: block; font-weight: 700; margin: 16px 0 6px; }
