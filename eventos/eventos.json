@@ -288,7 +288,7 @@
    "cidade": "Juazeiro do Norte (CE), local a definir",
    "tema": "Cibersegurança, CTF e cultura hacker",
    "url": "https://hackincariri.com.br/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "BSides Prague 2027",
@@ -388,15 +388,39 @@
     "papers": {
      "status": "aberta",
      "ate": "2027-02-28",
-     "url": "https://cybersecgo.com.br/"
+     "url": "https://cybersecgo.com.br/call-for-papers/"
     },
     "patrocinio": {
      "status": "aberta",
      "ate": "",
-     "url": "https://cybersecgo.com.br/"
+     "url": "https://cybersecgo.com.br/patrocine/"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "nome": "Ekoparty Miami 2027",
+   "inicio": "2027-05-14",
+   "fim": "2027-05-15",
+   "cidade": "Fort Lauderdale (FL), Broward County Convention Center",
+   "pais": "EUA",
+   "regiao": "EUA",
+   "formato": "presencial",
+   "tema": "Segurança ofensiva",
+   "url": "https://ekoparty.org/miami/",
+   "chamadas": {
+    "papers": {
+     "status": "aberta",
+     "ate": "",
+     "url": "https://sessionize.com/ekoparty-security-conference-miami-2027"
+    },
+    "patrocinio": {
+     "status": "aberta",
+     "ate": "",
+     "url": "https://forms.gle/rqercrZVpSLHnxAa6"
+    }
+   },
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "Security BSides Dublin 2027",
@@ -596,7 +620,7 @@
      "url": "https://bsidescdmx.org/es/evento/2027/patrocinadores/"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "Black Hat USA 2027",
@@ -682,7 +706,7 @@
    "cidade": "Belém (PA), local a definir",
    "tema": "Cibersegurança e hacking",
    "url": "https://xibesec.com.br/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "Cyber Security Summit Brasil 2027",
@@ -713,7 +737,7 @@
    "formato": "presencial",
    "tema": "Segurança ofensiva",
    "url": "https://nullbyte-con.org/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "8.8 Computer Security Conference",
@@ -749,6 +773,25 @@
    "cidade": "Brasília (DF)",
    "tema": "Segurança da informação",
    "url": "https://bsidesbsb.com/",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "nome": "BSides Colombia 2027",
+   "inicio": "",
+   "fim": "",
+   "cidade": "Bogotá (abril de 2027)",
+   "pais": "Colômbia",
+   "regiao": "América Latina",
+   "formato": "presencial",
+   "tema": "Segurança da informação",
+   "url": "https://bsidesco.org/",
+   "chamadas": {
+    "patrocinio": {
+     "status": "aberta",
+     "ate": "",
+     "url": "https://bsidesco.org/"
+    }
+   },
    "conferido_em": "2026-12-09"
   },
   {
@@ -821,7 +864,7 @@
    "formato": "presencial",
    "tema": "Segurança ofensiva",
    "url": "https://ekoparty.org/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "Europol Cybercrime Conference",
@@ -897,10 +940,10 @@
     "patrocinio": {
      "status": "aberta",
      "ate": "",
-     "url": "https://prereserva.mindthesec.com.br/"
+     "url": "https://www.mindthesec.com.br/seja-um-patrocinador"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "National Cyber Crime Conference (Massachusetts)",
