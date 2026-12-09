@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-09",
  "eventos": [
   {
    "nome": "Osint & Cachaça Goiânia",
@@ -92,7 +92,7 @@
      "url": "https://bsides.london/"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "SANS Cyber Threat Intelligence Summit 2027",
@@ -336,7 +336,7 @@
      "url": "https://forms.gle/cmwj2aCQD9LcsA317"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "Cellebrite C2C User Summit 2027",
@@ -372,7 +372,7 @@
      "url": "https://forms.gle/42YNQhzkRhtHGky2A"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "CyberSecGO 2027",
@@ -463,7 +463,7 @@
      "url": "https://www.technosecurity.us/east/exhibit/request-info-on-sponsoring-exhibiting"
     }
    },
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "ISS World Europe 2027",
@@ -572,7 +572,7 @@
    "formato": "presencial",
    "tema": "Segurança da informação",
    "url": "https://www.bsidesath.gr/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "Security BSides CDMX 2027",
@@ -651,7 +651,7 @@
    "formato": "presencial",
    "tema": "Segurança da informação e CTF",
    "url": "https://bsidesfortaleza.com.br",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "nome": "SANS DFIR Summit 2027",
@@ -725,7 +725,7 @@
    "formato": "presencial",
    "tema": "Segurança da informação",
    "url": "https://8dot8.org/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "pais": "Brasil",
@@ -737,7 +737,7 @@
    "cidade": "Belo Horizonte (MG)",
    "tema": "Hacking e segurança",
    "url": "https://bhack.com.br/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "pais": "Brasil",
@@ -749,7 +749,7 @@
    "cidade": "Brasília (DF)",
    "tema": "Segurança da informação",
    "url": "https://bsidesbsb.com/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "pais": "Brasil",
@@ -761,7 +761,7 @@
    "cidade": "Curitiba (PR)",
    "tema": "Segurança da informação",
    "url": "https://bsidescwb.com.br/",
-   "conferido_em": "2026-12-07"
+   "conferido_em": "2026-12-09"
   },
   {
    "pais": "Brasil",
@@ -772,8 +772,8 @@
    "inicio": "",
    "cidade": "Florianópolis (SC)",
    "tema": "Segurança da informação",
-   "url": "https://bsidesfloripa.com.br/",
-   "conferido_em": "2026-12-07"
+   "url": "https://www.bsidesfloripa.org/",
+   "conferido_em": "2026-12-09"
   },
   {
    "pais": "Brasil",
