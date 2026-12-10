@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-09",
+ "atualizado_em": "2026-12-10",
  "eventos": [
   {
    "nome": "Osint & Cachaça Goiânia",
@@ -11,6 +11,18 @@
    "formato": "presencial",
    "tema": "OSINT",
    "url": "https://forms.gle/4T6dKNzYvFLtsPR59",
+   "oc": "oc"
+  },
+  {
+   "nome": "Osint & Cachaça Porto Alegre",
+   "inicio": "2026-12-22",
+   "fim": "",
+   "cidade": "Porto Alegre",
+   "pais": "Brasil",
+   "regiao": "Brasil",
+   "formato": "presencial",
+   "tema": "OSINT",
+   "url": "https://forms.gle/jyonmi3VJ3JrotT28",
    "oc": "oc"
   },
   {
