@@ -1,12 +1,17 @@
 # Mantém o projeto Supabase do sorteio e da interação ativo.
-# O plano gratuito pausa o projeto depois de cerca de 7 dias sem atividade.
-# Todo dia, uma consulta só de leitura (oc_evento_info, a mesma da página /sorteio)
-# usa a chave pública que já está no site. Se falhar, o GitHub avisa por e-mail.
+# O plano gratuito pausa o projeto quando vê pouca atividade. Em 13-14/12/2026 ele pausou
+# mesmo com uma consulta diária só de leitura, então agora a rotina:
+#   1. grava no banco (oc_batimento atualiza uma linha da tabela oc.batimento);
+#   2. faz a mesma consulta da página /sorteio (oc_evento_info);
+#   3. roda duas vezes por dia.
+# Usa a chave pública que já está no site. Se falhar, o GitHub avisa por e-mail:
+# o projeto provavelmente pausou e precisa de "Resume project" em supabase.com (conta osmosint1).
 name: Supabase ativo
 
 on:
   schedule:
-    - cron: "17 9 * * *"   # todo dia, 6h17 em Brasília
+    - cron: "17 9 * * *"    # 6h17 em Brasília
+    - cron: "47 21 * * *"   # 18h47 em Brasília
   workflow_dispatch:
 
 permissions:
@@ -16,19 +21,27 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      URL: https://cprpzmdwjvpmrbjyezra.supabase.co/rest/v1/rpc
+      KEY: sb_publishable_ZaJR8ZWIeuM_sm4wrlGr_Q_QlHwpNID
     steps:
-      - name: Consulta leve ao banco
+      - name: Gravar o batimento e consultar o encontro
         run: |
+          chamar() {
+            curl -s -o resposta.json -w "%{http_code}" -X POST "$URL/$1" \
+              -H "apikey: $KEY" -H "Content-Type: application/json" -d "$2"
+          }
           for i in 1 2 3; do
-            code=$(curl -s -o resposta.json -w "%{http_code}" -X POST \
-              "https://cprpzmdwjvpmrbjyezra.supabase.co/rest/v1/rpc/oc_evento_info" \
-              -H "apikey: sb_publishable_ZaJR8ZWIeuM_sm4wrlGr_Q_QlHwpNID" \
-              -H "Content-Type: application/json" \
-              -d '{"p_slug":null}')
-            echo "Tentativa $i: HTTP $code"
-            [ "$code" = "200" ] && exit 0
+            b=$(chamar oc_batimento '{}')
+            cp resposta.json batimento.json 2>/dev/null || true
+            e=$(chamar oc_evento_info '{"p_slug":null}')
+            echo "Tentativa $i: batimento HTTP $b, consulta HTTP $e"
+            if [ "$b" = "200" ] && [ "$e" = "200" ]; then
+              echo "Batimento gravado:"; cat batimento.json; echo
+              exit 0
+            fi
             sleep 30
           done
-          echo "::error::O Supabase não respondeu. O projeto pode estar pausado: reative em supabase.com (Restore project)."
+          echo "::error::O Supabase não respondeu. O projeto pode estar pausado: reative em supabase.com (Resume project, conta osmosint1)."
           cat resposta.json || true
           exit 1
